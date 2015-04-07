@@ -4,15 +4,14 @@
 
 ## Reference
 ### Variables
-#### Types
-C.run currently handles the following data types:
-* `int` - for integer values (e.g. 1,2,-3)
-* `real` - for floating point numbers (e.g. -3.14, .10, 1.0)
-* `text` - for character strings (e.g. "See Spot Run")
-* `list` - for heterogeneous arrays (e.g. [1, 3.14, "Spot", ["Nested", "List"]]) 
+
 
 #### Declarations
 Variables must be declared before they can be used. Declarations comprise a type followed by the variable identifier.
+
+```
+<typename> <identifier>
+```
 
 Examples:
 ```python
@@ -21,11 +20,37 @@ real r
 text t
 list a
 ```
+##### Types
+C.run currently handles the following data types:
+* `int` - for integer values (e.g. 1,2,-3)
+* `real` - for floating point numbers (e.g. -3.14, .10, 1.0)
+* `text` - for character strings (e.g. "See Spot Run")
+* `list` - for heterogeneous arrays (e.g. [1, 3.14, "Spot", ["Nested", "List"]]) 
+
+##### Identifiers
+Variables generally follow the C-style variable id convention: A letter or underscore followed by any number of letters/underscores/numbers:
+
+```regexp
+[a-zA-Z_][a-zA-Z_0-9]*
+```
+_In other words: variable names cannot start with a digit._
+
+Example:
+```C
+int myVar
+int myVar02
+int _02_myVar
+```
+
+
 
 #### Assignment
 Values can be assigned to variables during declaration (as an initialization) or after declaration, using an assignment statement. 
 
 To initialize a variable during declaration just append the assignment operator and value to the end of a declaration:
+``` 
+<typename> <identifier> = <value>
+```
 
 ```python
 int i = 3
@@ -34,9 +59,23 @@ text t = "See Spot Run!"
 list a = [i, 3.14159, t, "Go Spot!"]
 ```
 
+The assignment statement proper begins with the `let` keyword:
+```
+let <identifier> = <value>
+```
+
+Example:
+```python
+text name
+let name = "Spot"
+```
 ### I/O
 #### Output
 Simple output is handled via the `print` statement. It's composed of the keyword `print` followed by a string expression.
+
+```
+print <print string>
+```
 
 Example:
 ```python
@@ -52,6 +91,9 @@ print "See Spot "+ activity + "."
 
 #### Input
 As C.run is a web-based language, input is handled through 'prompt' dialog pop-ups (like alerts, with an input field). Therefore, C.run input is handled through the `prompt` expression, which returns the user's input.
+```
+prompt <prompt string>
+```
 
 Example:
 ```python
@@ -60,3 +102,101 @@ Example:
 int i = prompt "Please enter a number:"
 ```
 ### Control Structures
+At the time of writing, C.run has very few control structures implemented, including the `if` statement, the `if`-`else` statement, and the `while` loop.
+#### If
+Basic conditional execution is handled with the `if` statement. It has the following form:
+
+```
+if <condition>
+  <statements>
+end if
+```
+
+Example:
+```python
+if 2 > 1
+  print "I thought it was."
+end if
+```
+
+#### If-else
+The `if`-`else` structure adds an `else` clause to the `if` statement, making its form:
+```
+if <condition>
+  <statements>
+else
+  <statements>
+end if
+```
+
+Example:
+
+```python
+text s = "Spot"
+if s = "Fido"
+  print "Wrong dog!"
+else
+  print "You found her!"
+end if
+```
+
+_Note: While there are plans for a simplified `else if` statement structure, it has not yet been implemented._
+#### While loops
+Loops are handled by a simple `while` statement:
+```
+while <condition>
+  <statements>
+repeat
+```
+
+Example:
+```python
+# Traditional counting loop:
+int i = 0
+while i < 3
+  print i
+  let i = i + 1
+repeat
+
+# Using input for a sentinel value:
+text again = "Y"
+while again = "Y"
+  print "You said again!"
+  let text = prompt "Do it again?"
+repeat
+```
+### Procedures
+C.run has support for rudimentary procedures. _Note: At this time, **all** variables are in the global scope._
+#### Definitions
+Procedures are defined with the `proc` keyword:
+
+```
+proc <procedure name>:
+  <statements>
+end proc
+```
+
+_Note: the colon (':') following the &lt;procedure name&gt; is likely to be deprecated in upcoming releases._
+
+Example:
+
+```python
+proc fetch:
+  print "See Spot fetch the ball!"
+end proc
+```
+#### Calls
+Procedures are invoked (called) using the `do` keyword:
+
+```
+do <procedure name>
+```
+
+Example:
+```python
+# This loop calls the 'fetch' procedure (defined above) 3 times.
+int i = 0
+while i < 3
+  do fetch
+repeat
+```
