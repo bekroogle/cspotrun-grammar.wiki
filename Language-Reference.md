@@ -141,8 +141,33 @@ end if
 ```
 
 _Note: While there are plans for a simplified `else if` statement structure, it has not yet been implemented._
-#### While loops
-Loops are handled by a simple `while` statement:
+#### Loops
+##### Counting Loops
+This construct is in lieu of a `for` loop. It allows the user to initialize a variable and a range; it then auto-increments (by +1).
+
+```
+while <id> = <expr> to <expr>
+  <statements>
+repeat
+```
+
+Example:
+
+```python
+# Total output: 1, 2, 3, 4, 5, 6
+
+# Outputs: 1, 2, 3, 4, 5, 
+while i = 1 to 5
+  print i + ", "
+repeat
+
+# Outputs: 6
+print i
+```
+
+
+##### While Loops
+Traditionally, loops are handled by a simple `while` statement:
 ```
 while <condition>
   <statements>
