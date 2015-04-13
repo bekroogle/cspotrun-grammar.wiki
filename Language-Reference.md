@@ -145,6 +145,8 @@ _Note: While there are plans for a simplified `else if` statement structure, it 
 ##### Counting Loops
 This construct is in lieu of a `for` loop. It allows the user to initialize a variable and a range; it then auto-increments (by +1).
 
+_Note: If a counting loop is initialized with a previously undeclared variable, it will automatically be declared and initialized in the symbol table as an integer._
+
 ```
 while <id> = <expr> to <expr>
   <statements>
@@ -176,7 +178,7 @@ repeat
 
 Example:
 ```python
-# Traditional counting loop:
+# Iterative loop:
 int i = 0
 while i < 3
   print i
