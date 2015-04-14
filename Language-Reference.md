@@ -4,8 +4,6 @@
 
 ## Reference
 ### Variables
-
-
 #### Declarations
 Variables must be declared before they can be used. Declarations comprise a type followed by the variable identifier.
 
@@ -42,8 +40,6 @@ int myVar02
 int _02_myVar
 ```
 
-
-
 #### Assignment
 Values can be assigned to variables during declaration (as an initialization) or after declaration, using an assignment statement. 
 
@@ -69,6 +65,38 @@ Example:
 text name
 let name = "Spot"
 ```
+
+#### Methods
+
+Some variable types have built-in methods. They are called using the following syntax:
+
+```
+<id>.<method>
+```
+
+_Note: Methods don't use empty parentheses. Only parameterized methods have parentheses._
+
+##### Text Methods
+Variables of type `text` have some useful built-in methods:
+
+```
+length
+lowercase
+reverse
+uppercase
+```
+
+Example:
+
+```python
+text t = "Spot."
+print t                         # Outputs: Spot.
+print t.length                  # Outputs: 4
+print t.lowercase               # Outputs: spot.
+print t.reverse                 # Outputs: .topS
+print t.uppercase               # Outputs: SPOT.
+```
+
 ### I/O
 #### Output
 Simple output is handled via the `print` statement. It's composed of the keyword `print` followed by a string expression.
