@@ -5,6 +5,8 @@
    * [Types](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#types)
     * [Identifiers](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#identifiers)
  * [Assignment](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#assignment)
+ * [Methods](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#methods)
+    * [Text Methods](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#text-methods)
 * [I/O](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#io)
  * [Output](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#output)
  * [Input](https://github.com/bekroogle/cspotrun/wiki/Language-Reference#input)
