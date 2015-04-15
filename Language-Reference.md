@@ -171,7 +171,7 @@ end if
 _Note: While there are plans for a simplified `else if` statement structure, it has not yet been implemented._
 #### Loops
 ##### Counting Loops
-This construct is in lieu of a `for` loop. It allows the user to initialize a variable and a range; it then auto-increments (by +1).
+This construct is in lieu of a `for` loop. It allows the user to initialize a variable and a range; it then auto-increments (if ending bound is greater than beginning bound) or auto-decrements (if ending bound is less than beginning bound). If the bounds are equal, it throws a syntax error.
 
 _Note: If a counting loop is initialized with a previously undeclared variable, it will automatically be declared and initialized in the symbol table as an integer._
 
@@ -193,6 +193,11 @@ repeat
 
 # Outputs: 6
 print i
+
+# Outputs: 5 4 3 2 1
+while i = 5 to 1
+  print i + " "
+repeat
 ```
 
 
