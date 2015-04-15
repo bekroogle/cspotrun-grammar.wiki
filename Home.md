@@ -8,4 +8,4 @@ Welcome to the cspotrun wiki!
   - [X] .uppercase
 - [x] Counting loops
   - [x] Ascending
-  - [ ] Descending
+  - [x] Descending
