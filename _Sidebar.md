@@ -14,7 +14,7 @@
  * [If](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#if)
  * [If-else](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#if-else)
  * [Loops](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#loops)
-   * [Counting loops](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#counting-loops)
+   * [Counting loops](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#counting-while-to-loops)
     * [While loops](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#while-loops)
  * [Procedures](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#procedures)
    * [Definitions](https://github.com/bekroogle/cspotrun-grammar/wiki/Language-Reference#definitions)
