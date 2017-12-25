@@ -170,8 +170,8 @@ end if
 
 _Note: While there are plans for a simplified `else if` statement structure, it has not yet been implemented._
 #### Loops
-##### Counting Loops
-This construct is in lieu of a `for` loop. It allows the user to initialize a variable and a range; it then auto-increments (if ending bound is greater than beginning bound) or auto-decrements (if ending bound is less than beginning bound). If the bounds are equal, it throws a syntax error.
+##### Counting (while-to) Loops
+This construct is in lieu of a `for` loop (Thanks to Andy Stefik for [revealing](https://doi.org/10.1145/2534973) how absolutely *not* intuitive the keyword `for` is.) The while-to construct  allows the user to initialize a variable and a range; it then auto-increments (if ending bound is greater than beginning bound) or auto-decrements (if ending bound is less than beginning bound). If the bounds are equal, it throws a syntax error.
 
 _Note: If a counting loop is initialized with a previously undeclared variable, it will automatically be declared and initialized in the symbol table as an integer._
 
